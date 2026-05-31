@@ -1,0 +1,22 @@
+{
+  "name": "signal-hunter",
+  "version": "1.0.0",
+  "description": "Pre-catalyst stock scanner powered by agentic AI web search",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js,.jsx"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.383.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8",
+    "eslint": "^9.11.1"
+  }
+}
